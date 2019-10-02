@@ -1,0 +1,1 @@
+WHOIS responses are parsed using Tokenizer templates.
